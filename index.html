@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Екран саду — Сад нашої групи</title>
+<link rel="icon" href="assets/iskryk/iskryk-head-only.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600..900&display=swap">
+<link rel="stylesheet" href="css/screen.css">
+</head>
+<body>
+<div id="fit"><main id="stage">
+  <div id="world">
+    <svg id="bg" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+    <div id="clouds" aria-hidden="true"></div>
+    <div id="plots"></div>
+    <div id="isk-garden" class="isk"></div>
+    <div id="flutter" aria-hidden="true"></div>
+  </div>
+
+  <div id="hud">
+    <h1 id="title">Сад нашої групи</h1>
+    <div id="count">Клумб: <b>0</b></div>
+    <div id="hint">
+      <p>Мої квітки: <span class="nb"><i data-f="dandelion"></i>тілом <u></u>,</span> <span class="nb"><i data-f="bell"></i>словами <u></u>,</span> <span class="nb"><i data-f="sunflower"></i>уявою <u></u>.</span></p>
+      <p>Коли я <u></u>, мені допомагає <u></u>.</p>
+    </div>
+  </div>
+
+  <section id="close" hidden>
+    <svg id="close-bg" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+    <svg id="close-clump" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+    <div id="isk-close" class="isk"></div>
+    <svg id="water" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+    <div id="bubbles"></div>
+  </section>
+
+  <section id="finale">
+    <div id="confetti" aria-hidden="true"></div>
+    <div id="summary"></div>
+  </section>
+
+  <button id="full" type="button" aria-label="На весь екран" title="На весь екран">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18V8h10M30 8h10v10M40 30v10H30M18 40H8V30" fill="none" stroke="#2B2266" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</main></div>
+<script src="data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/store.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/screen.js"></script>
+</body>
+</html>

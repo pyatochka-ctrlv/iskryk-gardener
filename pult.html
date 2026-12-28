@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пульт — Сад нашої групи</title>
+<link rel="icon" href="assets/iskryk/iskryk-point.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600..900&display=swap">
+<link rel="stylesheet" href="css/pult.css">
+</head>
+<body>
+<div id="app">
+  <aside>
+    <section id="top" class="card">
+      <div id="mini"><iframe src="index.html?mini=1" title="Мініатюра екрана дітей" tabindex="-1"></iframe></div>
+      <div id="info">
+        <p id="planted">Клумб: 0 з 12</p>
+        <p id="sync" role="status"><span class="dot"></span><span id="sync-t">Шукаю екран саду…</span></p>
+        <a id="open" href="index.html" target="iskryk-screen" hidden>Відкрити екран</a>
+      </div>
+      <div id="show">
+        <button id="next" class="big yellow" disabled>Далі → у сад</button>
+        <button id="final" class="big green" disabled>Наш сад розквіт!</button>
+      </div>
+    </section>
+
+    <section class="card" id="tools">
+      <button id="photo" disabled>Зберегти фото саду</button>
+      <button id="sound" role="switch" aria-checked="false">Звук: вимкнено</button>
+      <button id="hint" role="switch" aria-checked="true">Фраза на екрані: так</button>
+      <button id="reset" class="danger">Почати спочатку</button>
+    </section>
+
+    <section class="card" id="planted-card">
+      <h2>Посаджені клумби</h2>
+      <p id="none">Тут з’являться клумби дітей.</p>
+      <ul id="list"></ul>
+    </section>
+
+  </aside>
+
+  <main class="card">
+    <p id="tip">Встигаємо 6–8 охочих. Допоможіть фразою: <b>«Коли ти ___, тобі допомагає…?»</b></p>
+    <form id="form" autocomplete="off">
+      <h2 id="form-h">Нова клумба</h2>
+      <fieldset><legend>1. Символ</legend><div id="symbols"></div></fieldset>
+      <fieldset><legend>2. Колір таблички</legend><div id="colors"></div></fieldset>
+      <fieldset><legend>3. Квітки-способи і негода</legend><div id="beds"></div></fieldset>
+      <div id="bar">
+        <span id="need"></span>
+        <button type="button" id="cancel">Очистити</button>
+        <button type="submit" id="plant" class="big yellow" disabled>Посадити!</button>
+      </div>
+    </form>
+  </main>
+</div>
+
+<div id="toast" role="status"></div>
+<dialog id="ask"><p id="ask-t"></p><div><button id="ask-no" value="no">Ні, залишити</button><button id="ask-yes" class="danger" value="yes">Так</button></div></dialog>
+
+<script src="data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/store.js"></script>
+<script src="js/photo.js"></script>
+<script src="js/pult.js"></script>
+</body>
+</html>
